@@ -1,0 +1,7 @@
+# Khoá API và cấu hình máy
+env.json
+local.properties
+
+# Thư mục sinh ra khi build
+build/
+.dart_tool/
